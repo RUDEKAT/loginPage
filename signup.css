@@ -1,0 +1,262 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+
+.log-in-page {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(131, 131, 131);
+}
+
+.modal {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding: 2rem 2rem;
+  background-color: #fff;
+  border-radius: 1rem;
+  row-gap: 2rem;
+}
+
+.shopify-logo {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.shopify-logo p {
+  color: #000;
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.8px;
+}
+
+.title {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  row-gap: 0.25rem;
+}
+
+.login-with-email-button-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  row-gap: 2rem;
+  align-self: stretch;
+}
+
+.header {
+  color: #282828;
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -0.7px;
+}
+
+.sub-header {
+  color: #656565;
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.4px;
+}
+
+.email-input-button-sect {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  row-gap: 0.5rem;
+}
+
+.email-input-button-sect label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  align-self: stretch;
+  width: 100%;
+  height: auto;
+}
+
+.email-input-button-sect label input {
+  padding: 0.5rem 1rem;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  border: 0.025rem solid #000;
+  background-color: #f3f3f3;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.email-input-button-sect label input:focus,
+.email-input-button-sect label input:focus-visible {
+  outline: none;
+  border-color: #292bd4; /* example color (indigo) */
+  background-color: #ffffff;
+}
+
+.email-input-button-sect label:focus-within {
+  /* optional — e.g., lift or change background */
+  transform: translateY(-1px);
+  transition: transform 0.15s ease;
+}
+
+.email-input-button-sect button {
+  display: flex;
+  padding: 0.5rem 1rem;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 0.5rem;
+  border: 0.5px solid #808080;
+  background: linear-gradient(0deg, #858585 -118.32%, #161616 103.15%);
+  box-shadow: 0 -1px 1px 0 #000 inset;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.login-with-passkey-social-icon {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 1rem;
+}
+
+.login-with-passkey-social-icon button {
+  display: flex;
+  padding: 0.5rem 1rem;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 0.5rem;
+  background-color: #f1f1f1;
+  color: hsla(0, 0%, 40%, 1);
+  cursor: pointer;
+}
+
+.social-icon {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 0.5rem;
+}
+
+.iconz {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 2rem;
+  justify-content: center;
+  align-items: center;
+  flex: 1 0 0;
+  background-color: #f1f1f1;
+  border-radius: 0.5rem;
+  column-gap: 0.25rem;
+}
+
+.iconz p {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: -1px;
+  color: #656565;
+}
+
+.get-started {
+  width: 90%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  flex-wrap: nowrap;
+  row-gap: 0.5rem;
+}
+
+.terms p {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: -1px;
+  color: #656565;
+}
+.terms p a {
+  text-decoration: none;
+}
+
+.link {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+}
+
+.link {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: -1px;
+  color: #656565;
+}
+
+.link a {
+  text-decoration: none;
+}
+
+.help-links a {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  column-gap: 0.5rem;
+  text-decoration: none;
+  color: #7d7d7d;
+  font-size: 0.8rem;
+}
+
+.option {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.horizontal {
+  border: 0.5px solid rgb(77, 75, 75);
+  width: 200px;
+  height: 1px;
+}
